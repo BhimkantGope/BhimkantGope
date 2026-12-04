@@ -52,26 +52,9 @@ MCA student learning full-stack web development and problem solving with Java an
 | Project | Description | Tech |
 |---|---|---|
 | 🏡 [**Tripnest**](https://github.com/BhimkantGope/tripnest) | An Airbnb-inspired stays booking platform with listings, reviews and user login | JavaScript, Node.js, Express.js, MongoDB, and EJS, Passport |
-| 📝 [**To-Do List App**](https://github.com/BhimkantGope/to-do-list-app) | A responsive task management application
-**Highlights:** Add, edit, delete, complete tasks, and Local Storage | HTML, CSS, JavaScript |
-| 🌐 [**My Portfolio**](https://github.com/BhimkantGope/my-portfolio) | My personal portfolio website showcasing my skills, education, and development projects
-**Live Website:** [Visit Portfolio](https://bhimkantgope.vercel.app/) | HTML, CSS, JavaScript |
+| 📝 [**To-Do List App**](https://github.com/BhimkantGope/to-do-list-app) | A responsive task management application **Highlights:** Add, edit, delete, complete tasks, and Local Storage | HTML, CSS, JavaScript |
+| 🌐 [**My Portfolio**](https://github.com/BhimkantGope/my-portfolio) | My personal portfolio website showcasing my skills, education, and development projects **Live Website:** [Visit Portfolio](https://bhimkantgope.vercel.app/) | HTML, CSS, JavaScript |
 
-### 🏡 [TripNest](https://github.com/BhimkantGope/tripnest)
-An Airbnb-inspired accommodation platform built with Node.js, Express.js, MongoDB, and EJS.
-
-**Highlights:** Listing management, CRUD operations, reviews, Joi validation, and error handling.
-
-### 📝 [To-Do List App](https://github.com/BhimkantGope/to-do-list-app)
-A responsive task management application built using HTML, CSS, and JavaScript.
-
-**Highlights:** Add, edit, delete, complete tasks, and Local Storage.
-
-### 🌐 [My Portfolio](https://github.com/BhimkantGope/my-portfolio)
-My personal portfolio website showcasing my skills, education, and development projects.
-
-**Live Website:** [Visit Portfolio](https://bhimkantgope.vercel.app/)
- 
 ---
  
 ## 📈 Activity
