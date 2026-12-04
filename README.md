@@ -51,9 +51,24 @@ MCA student learning full-stack web development and problem solving with Java an
  
 | Project | Description | Tech |
 |---|---|---|
-| [**Tripnest**](https://github.com/<your-username>/tripnest) | Airbnb-inspired stays website with listings, reviews and user login | Node.js, Express, MongoDB, EJS, Passport |
+| 🏡 [TripNest](https://github.com/BhimkantGope/tripnest) | Airbnb-inspired stays website with listings, reviews and user login | Node.js, Express, MongoDB, EJS, Passport |
 | [**College Finder**](https://github.com/<your-username>/college-finder) | Search colleges of any Indian state using a public universities API | HTML, CSS, JavaScript, Axios |
 | [**DSA in Java**](https://github.com/<your-username>/dsa-java) | LeetCode and GFG solutions with explanations and complexity | Java |
+
+### 🏡 [TripNest](https://github.com/BhimkantGope/tripnest)
+An Airbnb-inspired accommodation platform built with Node.js, Express.js, MongoDB, and EJS.
+
+**Highlights:** Listing management, CRUD operations, reviews, Joi validation, and error handling.
+
+### 📝 [To-Do List App](https://github.com/BhimkantGope/to-do-list-app)
+A responsive task management application built using HTML, CSS, and JavaScript.
+
+**Highlights:** Add, edit, delete, complete tasks, and Local Storage.
+
+### 🌐 [My Portfolio](https://github.com/BhimkantGope/my-portfolio)
+My personal portfolio website showcasing my skills, education, and development projects.
+
+**Live Website:** [Visit Portfolio](https://bhimkantgope.vercel.app/)
  
 ---
  
