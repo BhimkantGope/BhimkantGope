@@ -24,9 +24,11 @@ MCA student learning full-stack web development and problem solving with Java an
  
 ## 🙋 About Me
  
-- 🎓 MCA student at `Marwari College Ranchi`
+- 🎓 MCA student at `Marwari College Ranchi`  (2025–2027)
 - 🌱 Currently building: **Tripnest**, an Airbnb-inspired stays booking web app
 - 📚 Practicing DSA in Java on LeetCode and learning the MERN stack
+- 💻 Interested in **Full Stack Web Development**
+- 💼 Web Development Intern at **Briztech Infosystems**
 - 💬 Ask me about: Java, JavaScript, Node.js, Express, MongoDB
 
 
@@ -38,7 +40,6 @@ MCA student learning full-stack web development and problem solving with Java an
 - 💻 Interested in **Full Stack Web Development**
 - 🌱 Currently improving my skills in the **MERN Stack**
 - 🚀 Building projects to strengthen my development skills
-- 💼 Web Development Intern at **Briztech Infosystems**
 ---
  
 ## 🛠️ Tech Stack
