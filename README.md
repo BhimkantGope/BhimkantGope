@@ -25,7 +25,7 @@ MCA student learning full-stack web development and problem solving with Java an
  
 ## 🙋 About Me
  
-- 🎓 MCA student at `<your college name>`
+- 🎓 MCA student at `Marwari College Ranchi`
 - 🌱 Currently building: **Tripnest**, an Airbnb-inspired stays booking web app
 - 📚 Practicing DSA in Java on LeetCode and learning the MERN stack
 - 💬 Ask me about: Java, JavaScript, Node.js, Express, MongoDB
