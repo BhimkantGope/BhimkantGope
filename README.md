@@ -10,6 +10,8 @@
 
 </div>
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## About Me
@@ -212,11 +214,13 @@ I practise DSA in Java on LeetCode:
 
 Silver Medal, Taolu Nanquan (Junior), 19th Jharkhand State Junior Wushu Championship
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 <div align="center">
 
 ## Open To
+
+<div align="center">
 
 ![SDE](https://img.shields.io/badge/Software_Engineer-58a6ff?style=for-the-badge)
 ![Full Stack](https://img.shields.io/badge/Full--Stack_Developer-58a6ff?style=for-the-badge)
@@ -230,21 +234,27 @@ Silver Medal, Taolu Nanquan (Junior), 19th Jharkhand State Junior Wushu Champion
 
 ## Let's Connect
 
-<div align="center">
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bhimkantgope.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhimkant-gope-2ba651284/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhimkantgope8@gmail.com)
 
-</div>
 
 <!-- SNAKE ANIMATION -->
 <div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
+
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/snake.svg" width="100%" />
+</picture>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=120&section=footer" alt="" />
+
+</div>
