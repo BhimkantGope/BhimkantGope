@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=220&section=header&text=Bhimkant%20Gope&fontSize=70&fontColor=58a6ff&fontAlignY=35&desc=Full-Stack%20Developer%20%28MERN%29%20%7C%20MCA%20Student&descSize=20&descColor=8b949e&descAlignY=55&animation=fadeIn" alt="Bhimkant Gope, Full-Stack Developer and MCA Student" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+full-stack+web+apps;Tripnest+is+live+on+Render;Practising+DSA+in+Java" alt="Building full-stack web apps and practising DSA in Java" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=150&lines=%F0%9F%9A%80+Building+Full-Stack+Web+Apps;%F0%9F%8F%A1+Creator+of+Tripnest;%E2%98%95+DSA+in+Java;%F0%9F%8E%93+MCA+Student+at+Marwari+College" alt="Building full-stack web apps, creator of Tripnest, DSA in Java, MCA student" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bhimkantgope.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhimkant-gope-2ba651284/)
@@ -16,6 +16,8 @@
 
 ## 🙋 About Me
 
+<img align="right" width="300" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHFyOWdzZnBreHM3bWgzNHo1a284aW84ZmVseHh1c2Y4ZGNyMHZrNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" alt="" />
+
 **I learn by building.** I build and deploy web apps with JavaScript, and strengthen my problem solving with Java.
 
 ```yaml
@@ -25,7 +27,22 @@
 🌱 Learning:     MERN stack, Data Structures & Algorithms
 📍 Based in:     Jharkhand, India
 💬 Ask me about: Java, JavaScript, Node.js, Express, MongoDB
+🔭 Looking for:  SDE / Full-Stack roles and internships
 ```
+
+<br clear="both" />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
+## ⚡ Quick Snapshot
+
+<div align="center">
+
+| 🚀 Deployed Projects | 💼 Internship Grade | 🎓 BCA CGPA | 📜 Certifications | 🥈 Wushu |
+|:---:|:---:|:---:|:---:|:---:|
+| **3** | **A+** | **8.04** | **3** | **State Silver** |
+
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
@@ -94,15 +111,54 @@ Node.js · Express · MongoDB · EJS · Passport · Bootstrap
 
 ### ✅ To-Do List
 
-A multi-page responsive app with reusable UI components and updates without page reloads.<br>
-**Built with:** HTML · CSS · JavaScript<br>
+> Multi-page task management web app
+
+<table>
+<tr>
+<td width="50%">
+
+**🔥 Highlights**
+- Reusable UI components
+- Updates without page reloads
+- Responsive design
+
+</td>
+<td width="50%">
+
+**🔧 Built With**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white)
+
 [💻 Code](https://github.com/BhimkantGope/To-Do-List)
+
+</td>
+</tr>
+</table>
 
 ### 🌐 Personal Portfolio
 
-A responsive site showcasing my skills, education and projects.<br>
-**Built with:** HTML · CSS · JavaScript<br>
+> My skills, education and projects in one place
+
+<table>
+<tr>
+<td width="50%">
+
+**🔥 Highlights**
+- Responsive design
+- Deployed on Vercel
+
+</td>
+<td width="50%">
+
+**🔧 Built With**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white)
+
 [🔗 Live](https://bhimkantgope.vercel.app/) · [💻 Code](https://github.com/BhimkantGope/My-Portfolio)
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>🔽 More Projects (click to expand)</b></summary>
@@ -121,10 +177,13 @@ A responsive site showcasing my skills, education and projects.<br>
 
 ## 💼 Experience
 
-**Web Development Intern · Briztech Infosystems, Ranchi** (Jan 2024 – Feb 2024)
+```
+🏢 Briztech Infosystems, Ranchi      Web Development Intern      Jan 2024 - Feb 2024
+   └─ Built and deployed a live college website page using HTML, CSS,
+      JavaScript, PHP and SQL. Completed with Grade A+.
+```
 
-- Built and deployed a live college website page using HTML, CSS, JavaScript, PHP and SQL
-- Completed the internship with Grade A+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 🎓 Education
 
@@ -138,6 +197,16 @@ A responsive site showcasing my skills, education and projects.<br>
 - Getting Started with Generative AI, IBM SkillsBuild (2026)
 - Full Stack Web Development (MERN Stack), Apna College (2026)
 - Java Programming, Apna College (2025 – 2026)
+
+## 🧩 Problem Solving
+
+I practise DSA in Java on LeetCode:
+
+- Understanding the brute force approach first
+- Optimising time and space complexity
+- Explaining why a solution works
+
+👉 [View my DSA repository](https://github.com/BhimkantGope/dsa-java)
 
 ## 🎯 2027 Goals
 
@@ -153,7 +222,21 @@ Silver Medal, Taolu Nanquan (Junior), 19th Jharkhand State Junior Wushu Champion
 
 <div align="center">
 
-### 🤝 Let's Connect
+### 🎯 Open To
+
+<div align="center">
+
+![SDE](https://img.shields.io/badge/Software_Engineer-58a6ff?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Full--Stack_Developer-58a6ff?style=for-the-badge)
+![Internships](https://img.shields.io/badge/Internships-238636?style=for-the-badge)
+
+> 🟢 Open to opportunities · 🚀 Ready to learn and contribute
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
+## 🤝 Let's Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bhimkantgope.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhimkant-gope-2ba651284/)
