@@ -1,65 +1,134 @@
-<!-- ## Hi there, 👋
-**BhimkantGope/BhimkantGope** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
 
-# Hi, I'm Bhimkant Gope 👋
- 
-MCA student learning full-stack web development and problem solving with Java and JavaScript.
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhimkant-gope-2ba651284/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhimkantgope8@gmail.com)
- 
----
- 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=220&section=header&text=Bhimkant%20Gope&fontSize=70&fontColor=58a6ff&fontAlignY=35&desc=MCA%20Student%20%7C%20Full-Stack%20Web%20Developer&descSize=20&descColor=8b949e&descAlignY=55&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Tripnest+with+Node.js+and+MongoDB;Practising+DSA+in+Java;Web+Development+Intern+at+Briztech+Infosystems;Learning+the+MERN+Stack" alt="Typing SVG" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bhimkantgope.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhimkant-gope-2ba651284/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhimkantgope8@gmail.com)
+
+</div>
+
 ## 🙋 About Me
- 
-- 🎓 MCA student at `Marwari College Ranchi`  (2025–2027)
-- 🌱 Currently building: **Tripnest**, an Airbnb-inspired stays booking web app
-- 📚 Practicing DSA in Java on LeetCode and learning the MERN stack
-- 💻 Interested in **Full Stack Web Development (MERN Stack)**
-- 💼 Web Development Intern at **Briztech Infosystems**
-- 💬 Ask me about: Java, JavaScript, Node.js, Express, MongoDB
 
----
- 
+**I learn by building.** I create web applications with the JavaScript stack and strengthen my problem solving with Java.
+
+```yaml
+🎓 Education:    MCA, Marwari College Ranchi (2025–2027)
+💼 Currently:    Web Development Intern @ Briztech Infosystems
+🔨 Building:     Tripnest, a stays booking web app
+🌱 Learning:     MERN stack, Data Structures & Algorithms
+💬 Ask me about: Java, JavaScript, Node.js, Express, MongoDB
+```
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🎯 2027 Goals
+
+- [ ] Practise DSA in Java consistently, all year
+- [ ] Complete and deploy Tripnest
+- [ ] Grow my MERN stack skills through real projects
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
 ## 🛠️ Tech Stack
- 
+
+**Languages**<br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frontend**<br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
+
+**Backend & Database**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Passport](https://img.shields.io/badge/Passport-34E27A?style=for-the-badge&logo=passport&logoColor=black)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Tools**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
- 
----
- 
-## 🚀 Featured Projects
- 
-| Project | Description | Tech |
-|---|---|---|
-| 🏡[Tripnest](https://github.com/BhimkantGope/tripnest) | An Airbnb-inspired stays booking platform with listings, reviews and user login | JavaScript, Node.js, Express.js, MongoDB, and EJS, Passport |
-| 📝[React Task Manager](https://github.com/BhimkantGope/react-task-manager) | A responsive task management application **Highlights:** Add, edit, delete, complete tasks, and Local Storage | HTML, CSS, JavaScript |
-| 🌐[My Portfolio](https://github.com/BhimkantGope/my-portfolio) | My personal portfolio website showcasing my skills, education, and development projects **Live Website:** [Visit Portfolio](https://bhimkantgope.vercel.app/) | HTML, CSS, JavaScript |
 
----
- 
-## 📈 Activity
- 
-- 🧩 Solving one DSA problem a day (see my [DSA repo](https://github.com/BhimkantGope/dsa-java))
-- 🔨 Building and improving Tripnest
- 
----
- 
-Thanks for visiting! Feel free to explore my repos and connect with me.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🏗️ Featured Projects
+
+### 🏡 Tripnest
+An Airbnb-inspired stays booking web app, currently in development.
+
+- Property listings
+- User reviews
+- User login with Passport
+
+**Built with:** Node.js · Express · MongoDB · EJS · Passport<br>
+🔗 [Code](https://github.com/BhimkantGope/tripnest)
+
+### 📝 Task Manager
+A responsive app to organise daily tasks.
+
+- Add, edit, delete and complete tasks
+- Tasks saved with Local Storage
+
+**Built with:** HTML · CSS · JavaScript<br>
+🔗 [Code](https://github.com/BhimkantGope/react-task-manager)
+
+### 🌐 Personal Portfolio
+My website showcasing my skills, education and projects.
+
+**Built with:** HTML · CSS · JavaScript<br>
+🔗 [Live](https://bhimkantgope.vercel.app/) · [Code](https://github.com/BhimkantGope/my-portfolio)
+
+<details>
+<summary><b>🔽 More Projects (click to expand)</b></summary>
+<br>
+
+| Project | Description |
+|---|---|
+| [Tic Tac Toe](https://github.com/BhimkantGope/tic-tac-toe-app) | Browser game in JavaScript |
+| [Rock Paper Scissors](https://github.com/BhimkantGope/rock-paper-scissors-app) | Browser game in JavaScript |
+| [Random Color Generator](https://github.com/BhimkantGope/random-color-generator) | Generates a random color and shows its RGB value |
+
+</details>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🧩 Problem Solving
+
+I practise DSA in Java on LeetCode, focusing on:
+
+- Understanding the brute force approach first
+- Optimising time and space complexity
+- Explaining why a solution works
+
+👉 [View my DSA repository](https://github.com/BhimkantGope/dsa-java)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🤝 Let's Connect
+
+I'm always happy to talk about web development, Java and DSA.
+
+📫 **bhimkantgope8@gmail.com**
+
+<div align="center">
+
+⭐ *Thanks for visiting! Feel free to explore my repositories.*
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=120&section=footer" />
