@@ -239,8 +239,8 @@ Silver Medal, Taolu Nanquan (Junior), 19th Jharkhand State Junior Wushu Champion
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhimkantgope8@gmail.com)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake-dark.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/output/snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/BhimkantGope/BhimkantGope/snake.svg" width="100%" />
 </picture>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=120&section=footer" alt="" />
